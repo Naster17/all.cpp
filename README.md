@@ -29,3 +29,6 @@ Feel free to supplement and send me pull requests about new tools and other cool
 
 # Android
 - [pocketpal](https://github.com/a-ghorbani/pocketpal-ai) Brings language models directly to your phone. **(LLM, Vision)**
+- [AI Gallery](https://github.com/google-ai-edge/gallery) Google gallery that showcases on-device ML/GenAI **(ML, LLM, Vision, TTS, Interaction)**
+- [Stable-Diffusion-Android](https://github.com/ShiftHackZ/Stable-Diffusion-Android) Stable Diffusion AI client app for Android **(Image, Edit)**
+- [local-dream](https://github.com/xororz/local-dream) Run Stable Diffusion on Android Devices with Snapdragon NPU acceleration **(Image, Edit)**
