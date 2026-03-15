@@ -21,6 +21,8 @@ Feel free to supplement and send me pull requests about new tools and other cool
 - [umx.cpp](https://github.com/sevagh/umx.cpp) Music Demuxing implementation **(Music demuxing)**
 - [rwkv.cpp](https://github.com/RWKV/rwkv.cpp) RWKV language model
 - [voxtral.cpp](https://github.com/andrijdavid/voxtral.cpp) Mistral Voxtral ASR model **(SpeachToText)**
+- [sam.cpp](https://github.com/YavorGIvanov/sam.cpp) Meta Segment Anything Model in pure C/C++ **(Segmets)**
+- [dinov2.cpp](https://github.com/lavaman131/dinov2.cpp) DINOv2 visual models in C/C++ **(image/pixel visual tasks)**
 
 # PC (Win/Linux)
 - [koboldcpp](https://github.com/LostRuins/koboldcpp) KoboldCpp Big set of LLM, TTS, Image/Video gen and so on
