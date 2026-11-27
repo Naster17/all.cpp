@@ -1,10 +1,7 @@
 # all.cpp
-Library of all 'local ai' projects specially ggml family. From local LLM to local Music Generation. So you can run everywhere!  
-I'm a big fan of running on-premise AI on every device I have at hand. From PCs and phones to smart watches, Arduino and ESP32 :)  
-And for such tasks, a huge and gramomatic python is often indispensable.  
-So I have collected for you a collection of all the projects built on the wonderful [ggml](https://github.com/ggml-org/ggml) lib for all platforms.  
-Every entry actually runs on ggml — directly or through llama.cpp / whisper.cpp / stable-diffusion.cpp. No ONNX/TFLite/ncnn lookalikes, no dead forks, no spam, at least 10 stars.  
-Feel free to supplement and send me pull requests about new tools and other cool stuff!
+Local AI projects built on [ggml](https://github.com/ggml-org/ggml) — from LLM to music generation, on every device I own: PCs, phones, smart watches, Arduino, ESP32.  
+Every entry really runs on ggml (directly or via llama.cpp / whisper.cpp / stable-diffusion.cpp), has 10+ stars and a live repo — no ONNX/TFLite lookalikes, no dead forks, no spam.  
+PRs with new tools are welcome!
 
 # Core (GGML)
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) LLM inference in C/C++ **(LLMs, Compute Vision)**
