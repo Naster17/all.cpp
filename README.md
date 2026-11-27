@@ -3,7 +3,7 @@ Library of all 'local ai' projects specially ggml family. From local LLM to loca
 I'm a big fan of running on-premise AI on every device I have at hand. From PCs and phones to smart watches, Arduino and ESP32 :)  
 And for such tasks, a huge and gramomatic python is often indispensable.  
 So I have collected for you a collection of all the projects built on the wonderful [ggml](https://github.com/ggml-org/ggml) lib for all platforms.  
-Only projects with real traction (at least 10 stars) and a live repo make it in — no dead forks, no spam.  
+Every entry actually runs on ggml — directly or through llama.cpp / whisper.cpp / stable-diffusion.cpp. No ONNX/TFLite/ncnn lookalikes, no dead forks, no spam, at least 10 stars.  
 Feel free to supplement and send me pull requests about new tools and other cool stuff!
 
 # Core (GGML)
@@ -31,33 +31,15 @@ Feel free to supplement and send me pull requests about new tools and other cool
 - [dinov2.cpp](https://github.com/lavaman131/dinov2.cpp) DINOv2 visual models in C/C++ **(image/pixel visual tasks)**
 - [privacy-filter.cpp](https://github.com/localai-org/privacy-filter.cpp) OpenAI privacy filter NER model in minimal C++ **(PII, NER)**
 
-# LLM Engines (non-GGML)
-- [BitNet](https://github.com/microsoft/BitNet) Official inference framework for 1-bit LLMs **(LLMs, 1-bit)**
-- [gemma.cpp](https://github.com/google/gemma.cpp) Standalone C++ inference engine for Gemma models **(LLMs)**
+# LLM Engines (GGML-based)
+- [BitNet](https://github.com/microsoft/BitNet) Official inference framework for 1-bit LLMs, built on llama.cpp **(LLMs, 1-bit)**
 - [chatglm.cpp](https://github.com/li-plus/chatglm.cpp) C++ implementation of ChatGLM-6B / ChatGLM2 / ChatGLM3 / GLM4 **(LLMs)**
 - [chatllm.cpp](https://github.com/foldl/chatllm.cpp) Pure C++ implementation of several models for real-time chatting **(LLMs, CPU/GPU)**
-- [PowerInfer](https://github.com/Tiiny-AI/PowerInfer) High-speed LLM serving for local deployment **(LLMs, sparse activation)**
-- [mllm](https://github.com/UbiquitousLearning/mllm) Fast multimodal LLM on mobile devices **(VLM, mobile)**
-- [T-MAC](https://github.com/microsoft/T-MAC) Low-bit LLM inference on CPU/NPU with lookup tables **(LLMs, LUT)**
 - [BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge) Run MoE models bigger than your RAM, on stock llama.cpp **(MoE, streaming)**
 - [inferssd](https://github.com/wici-ai/inferssd) Stream MoE experts from SSD, built on llama.cpp **(MoE, streaming)**
-
-# Inference Engines (multi-model)
-- [ncnn](https://github.com/Tencent/ncnn) High-performance neural network inference framework for mobile **(library)**
-- [MNN](https://github.com/alibaba/MNN) Blazing-fast lightweight inference engine, battle-tested in Alibaba apps **(library, mobile)**
-- [openvino](https://github.com/openvinotoolkit/openvino) Intel toolkit for optimizing and deploying inference **(library, CPU/NPU)**
-- [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) Google production-ready on-device LLM runtime **(LLMs, mobile)**
-- [runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks) Toolkit to run AI locally on device **(LLMs, mobile)**
-- [cactus](https://github.com/cactus-compute/engine) 2-bit quants, kernels and runtime for consumer devices **(LLMs, mobile)**
-- [TNN](https://github.com/Tencent/TNN) Tencent uniform deep learning inference framework **(library)**
-- [lite.ai.toolkit](https://github.com/xlite-dev/lite.ai.toolkit) 100+ models on MNN, ORT and TensorRT **(vision, toolkit)**
-- [lucebox](https://github.com/Luce-Org/lucebox) Inference engine for heterogeneous hardware and consumer GPUs **(LLMs)**
-- [OnnxStream](https://github.com/vitoplantamura/OnnxStream) Lightweight ONNX inference, runs Stable Diffusion on a Raspberry Pi Zero 2 **(ONNX, tiny)**
-- [TinyChatEngine](https://github.com/mit-han-lab/TinyChatEngine) On-device LLM inference library from MIT HAN Lab **(LLMs, edge)**
 - [moeshift](https://github.com/davide-troiani/moeshift) Memory-efficient MoE inference for Apple Silicon **(MoE, Metal)**
 
 # Speech To Text
-- [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) Speech-to-text, TTS, speaker diarization and enhancement on ONNX **(ASR, TTS, diarization)**
 - [transcribe.cpp](https://github.com/handy-computer/transcribe.cpp) ggml speech-to-text inference for 16+ model families **(ASR)**
 - [CrispASR](https://github.com/CrispStrobe/CrispASR) C++ ggml runtime hub for multilingual ASR and TTS models **(ASR, TTS)**
 - [parakeet.cpp](https://github.com/mudler/parakeet.cpp) Fast and portable Parakeet implementation on ggml **(ASR)**
@@ -66,7 +48,6 @@ Feel free to supplement and send me pull requests about new tools and other cool
 - [FunASR-GGML](https://github.com/huaxin0/FunASR-GGML) FunASR speech recognition inference on GGML **(ASR)**
 - [NeMo-Speech.cpp](https://github.com/NVIDIA/NeMo-Speech.cpp) Lightweight C++ inference runtime for NeMo Speech models **(ASR)**
 - [moss-transcribe.cpp](https://github.com/localai-org/moss-transcribe.cpp) C++17 port of OpenMOSS transcription **(ASR)**
-- [Whisper](https://github.com/Const-me/Whisper) High-performance DirectCompute GPGPU inference of Whisper **(ASR, Windows GPU)**
 - [ced.cpp](https://github.com/localai-org/ced.cpp) CED audio-tagging model, classifies everyday sounds **(audio tagging)**
 - [LocalVQE](https://github.com/localai-org/LocalVQE) Real-time neural acoustic echo cancellation **(AEC, audio)**
 - [obs-localvocal](https://github.com/royshil/obs-localvocal) OBS plugin for local speech recognition and captioning **(OBS, captions)**
@@ -98,7 +79,6 @@ Feel free to supplement and send me pull requests about new tools and other cool
 - [minimaxmusic.cpp](https://github.com/ServeurpersoCom/minimaxmusic.cpp) MiniMax Music 3 generator on GGML **(music generation)**
 - [yue2.cpp](https://github.com/ServeurpersoCom/yue2.cpp) YuE2 AI music generator, text + lyrics in **(music generation)**
 - [NeuralNote](https://github.com/DamRsn/NeuralNote) Audio plugin for audio-to-MIDI transcription **(MIDI, plugin)**
-- [obs-cleanstream](https://github.com/royshil/obs-cleanstream) OBS plugin that removes unwanted noise from live audio **(audio cleanup)**
 
 # Vision, Image & 3D
 - [depth-anything.cpp](https://github.com/localai-org/depth-anything.cpp) C++17/ggml port of Depth Anything 2 and 3 **(depth)**
@@ -112,10 +92,6 @@ Feel free to supplement and send me pull requests about new tools and other cool
 - [face-detect.cpp](https://github.com/mudler/face-detect.cpp) C++17 port of the InsightFace buffalo pipeline **(face recognition)**
 - [edge-dit.cpp](https://github.com/THU-MIG/edge-dit.cpp) Native C/C++ inference engine for Diffusion Transformers **(DiT)**
 - [AniStudio](https://github.com/FizzleDorf/AniStudio) Extendable generative media app on ImGui, OpenCV and ggml **(Image, Video)**
-- [Stable-Diffusion-NCNN](https://github.com/EdVince/Stable-Diffusion-NCNN) Stable Diffusion in ncnn, txt2img and img2img **(Image, ncnn)**
-- [axodox-machinelearning](https://github.com/axodox/axodox-machinelearning) Pure C++ ONNX implementation of multiple offline AI models **(Image, ONNX)**
-- [ADI-Stable-Diffusion](https://github.com/Windsander/ADI-Stable-Diffusion) Universal C/C++ framework to accelerate SD inference **(Image, acceleration)**
-- [vision-simple](https://github.com/lona-cn/vision-simple) YOLOv10/v11/v26 and PaddleOCR inference on ONNXRuntime **(OCR, detection)**
 
 # PC (Win/Linux)
 - [koboldcpp](https://github.com/LostRuins/koboldcpp) KoboldCpp Big set of LLM, TTS, Image/Video gen and so on
@@ -123,8 +99,6 @@ Feel free to supplement and send me pull requests about new tools and other cool
 - [llamafile](https://github.com/Mozilla-Ocho/llamafile) Distribute and run LLMs with a single file **(LLMs, single binary)**
 - [LocalAI](https://github.com/mudler/LocalAI) OpenAI-compatible local AI server with GGML C++ backends **(server, all modalities)**
 - [lemonade](https://github.com/lemonade-sdk/lemonade) Run local AI apps on your own GPU and NPU **(server, NPU)**
-- [unpaint](https://github.com/axodox/unpaint) Windows / Xbox app for generating AI images with Stable Diffusion **(Image, app)**
-- [Voconly](https://github.com/xinkyle/Voconly) Local-first AI voice typing with Whisper / SenseVoice / Parakeet **(dictation)**
 
 # Android
 - [pocketpal](https://github.com/a-ghorbani/pocketpal-ai) Brings language models directly to your phone. **(LLM, Vision)**
@@ -132,21 +106,11 @@ Feel free to supplement and send me pull requests about new tools and other cool
 - [Stable-Diffusion-Android](https://github.com/ShiftHackZ/Stable-Diffusion-Android) Stable Diffusion AI client app for Android **(Gen Image, Edit)**
 - [local-dream](https://github.com/xororz/local-dream) Run Stable Diffusion on Android Devices with Snapdragon NPU acceleration **(Gen Image, Edit)**
 - [ImageToolbox](https://github.com/T8RIN/ImageToolbox) AI transforms for images and other useful tools **(rmbg, denoise, upscale, enhance, colorize, ...)**
-- [whisper_android](https://github.com/vilassn/whisper_android) Offline speech recognition with Whisper and TensorFlow Lite **(ASR, Android)**
-
-# Embedded / MCU
-- [llama2.c](https://github.com/karpathy/llama2.c) Llama 2 inference in one file of pure C, runs on everything **(LLMs, tiny)**
-- [esp32-llm](https://github.com/DaveBben/esp32-llm) llama2.c port running on an ESP32 **(LLMs, ESP32)**
 
 # Robotics & VLA
-- [vla.cpp](https://github.com/VinRobotics/vla.cpp) Unified inference runtime for Vision-Language-Action models **(VLA, robotics)**
-- [vla.simd](https://github.com/cair-vinuni/vla.simd) Pure C++ VLA inference on CPUs, no GPU and no ggml **(VLA, CPU)**
+- [vla.cpp](https://github.com/VinRobotics/vla.cpp) Unified inference runtime for Vision-Language-Action models on ggml **(VLA, robotics)**
 - [llama_ros](https://github.com/mgonzs13/llama_ros) llama.cpp and llava.cpp for ROS 2 **(ROS 2, LLM, VLM)**
 - [whisper_ros](https://github.com/mgonzs13/whisper_ros) SileroVAD + whisper.cpp for ROS 2 **(ROS 2, ASR)**
-
-# Agents, RAG & Vector Search
-- [usearch](https://github.com/unum-cloud/usearch) Proximity graph for vector search across RAM, disk and GPU **(vector search)**
-- [agents.cpp](https://github.com/RunEdgeAI/agents.cpp) High-performance C++ SDK for AI agents **(agents)**
 
 # Exotic Platforms
 - [llama-cpp-tigerleopard](https://github.com/Scottcjn/llama-cpp-tigerleopard) llama.cpp port for Mac OS X Tiger and Leopard on PowerPC G4/G5 **(retro Mac)**
